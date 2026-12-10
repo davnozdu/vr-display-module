@@ -1,5 +1,7 @@
 # VR Display Mode
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Модуль KernelSU / Magisk: подключил VR-очки по USB-C — внешний дисплей включился сам, в режиме рабочего стола. Ничего нажимать не нужно.
 
 Заодно модуль ставит и обновляет приложение [VR Monitor](https://github.com/davnozdu/vr-usb-monitor), которое гасит внутренний экран и блокирует тачскрин.
@@ -108,3 +110,13 @@ CI компилирует `DisplayCtl.java` в dex (javac + d8), забирае�
 ## Лицензия
 
 MIT
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
