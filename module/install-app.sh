@@ -29,7 +29,7 @@ case "$out" in
         log "установка не удалась: $out"
         # Чаще всего это несовпадение подписи с уже стоящей сборкой.
         case "$out" in
-            *INSTALL_FAILED_UPDATE_INCOMPATIBLE*|*signatures do not match*)
+            *INSTALL_FAILED_UPDATE_INCOMPATIBLE*|*"signatures do not match"*)
                 log "подпись отличается от установленной — удалите старое приложение вручную"
                 ;;
         esac
