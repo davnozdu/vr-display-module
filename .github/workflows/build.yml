@@ -96,7 +96,8 @@ jobs:
               ;;
           esac
 
-          NAME="vr-display-mode-${TAG}.zip"
+          # Branch and PR refs contain "/" (fix/x, 1/merge); keep the zip in this folder.
+          NAME="vr-display-mode-$(printf '%s' "$TAG" | tr '/' '-').zip"
           (cd "$STAGE" && zip -r "../../$NAME" . -x '.*')
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
           unzip -l "$NAME"
